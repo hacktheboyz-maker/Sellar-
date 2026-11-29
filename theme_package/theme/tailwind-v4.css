@@ -1,0 +1,21 @@
+/* Optional Tailwind CSS v4 entry stylesheet. Place beside sellar-theme.css or adjust paths. */
+@import "tailwindcss";
+@import "./sellar-theme.css";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@theme inline {
+  --color-brand-primary: var(--sellar-brand-primary);
+  --color-brand-secondary: var(--sellar-brand-secondary);
+  --color-brand-accent: var(--sellar-brand-accent);
+  --color-canvas: var(--sellar-background);
+  --color-panel: var(--sellar-surface);
+  --color-foreground: var(--sellar-text);
+  --color-muted: var(--sellar-muted);
+  --color-line: var(--sellar-border);
+  --color-action: var(--sellar-primary-action);
+  --color-on-action: var(--sellar-on-primary);
+  --color-positive: var(--sellar-success);
+  --color-caution: var(--sellar-warning);
+  --color-negative: var(--sellar-danger);
+  --font-sans: var(--sellar-font-body);
+  --font-heading: var(--sellar-font-heading);
+}
